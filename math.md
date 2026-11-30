@@ -114,38 +114,38 @@ The solver seeds its initial state deterministically and advances by fixed-step 
 
 Literature Citations:
 
-Čindrak, S., Donvil, B., Lüdge, K., & Jaurigue, L. (2024). Enhancing the performance of quantum reservoir computing and solving the time-complexity problem by artificial memory restriction. Physical Review Research, 6. https://doi.org/10.1103/physrevresearch.6.013051
+1.) Čindrak, S., Donvil, B., Lüdge, K., & Jaurigue, L. (2024). Enhancing the performance of quantum reservoir computing and solving the time-complexity problem by artificial memory restriction. Physical Review Research, 6. https://doi.org/10.1103/physrevresearch.6.013051
 
 Cited by: 42
 
-Grigorenko, I., & Grigorenko, E. (2003). Chaotic Dynamics of the Fractional Lorenz System. Physical Review Letters, 91. https://doi.org/10.1103/physrevlett.91.034101
+2.) Grigorenko, I., & Grigorenko, E. (2003). Chaotic Dynamics of the Fractional Lorenz System. Physical Review Letters, 91. https://doi.org/10.1103/physrevlett.91.034101
 
 Cited by: 1015
 
-Harris, F. J. (1978). On the use of windows for harmonic analysis with the discrete Fourier transform. Proceedings of the IEEE, 66, 51–83. https://doi.org/10.1109/proc.1978.10837
+3.) Harris, F. J. (1978). On the use of windows for harmonic analysis with the discrete Fourier transform. Proceedings of the IEEE, 66, 51–83. https://doi.org/10.1109/proc.1978.10837
 
-Cited by: 11846
+ Cited by: 11846
 
-Hopf, H. (1964). Über die Abbildungen der dreidimensionalen Sphäre auf die Kugelfläche. Selecta Heinz Hopf, 38–63. https://doi.org/10.1007/978-3-662-25046-4_4
+4.) Hopf, H. (1964). Über die Abbildungen der dreidimensionalen Sphäre auf die Kugelfläche. Selecta Heinz Hopf, 38–63. https://doi.org/10.1007/978-3-662-25046-4_4
 
 Cited by: 745
 
-Li, B., & Furukawa, T. (2022). DRM-Based Colour Photometric Stereo Using Diffuse-Specular Separation for Non-Lambertian Surfaces. Journal of Imaging, 8, 40. https://doi.org/10.3390/jimaging8020040
+5.) Li, B., & Furukawa, T. (2022). DRM-Based Colour Photometric Stereo Using Diffuse-Specular Separation for Non-Lambertian Surfaces. Journal of Imaging, 8, 40. https://doi.org/10.3390/jimaging8020040
 
 Cited by: 6
 
-Lyons, D. W. (2003). An Elementary Introduction to the Hopf Fibration. Mathematics Magazine, 76, 87–98. https://doi.org/10.1080/0025570x.2003.11953158
+6.) Lyons, D. W. (2003). An Elementary Introduction to the Hopf Fibration. Mathematics Magazine, 76, 87–98. https://doi.org/10.1080/0025570x.2003.11953158
 
 Cited by: 5
 
-Peeters, G., Giordano, B. L., Susini, P., Misdariis, N., & McAdams, S. (2011). The Timbre Toolbox: Extracting audio descriptors from musical signals. The Journal of the Acoustical Society of America, 130, 2902–2916. https://doi.org/10.1121/1.3642604
+7.) Peeters, G., Giordano, B. L., Susini, P., Misdariis, N., & McAdams, S. (2011). The Timbre Toolbox: Extracting audio descriptors from musical signals. The Journal of the Acoustical Society of America, 130, 2902–2916. https://doi.org/10.1121/1.3642604
 
 Cited by: 715
 
-Stuart, J. T. (1958). On the non-linear mechanics of hydrodynamic stability. Journal of Fluid Mechanics, 4, 1–21. https://doi.org/10.1017/s0022112058000276
+8.) Stuart, J. T. (1958). On the non-linear mechanics of hydrodynamic stability. Journal of Fluid Mechanics, 4, 1–21. https://doi.org/10.1017/s0022112058000276
 
 Cited by: 827
 
-Välimäki, V., & Reiss, J. (2016). All About Audio Equalization: Solutions and Frontiers. Applied Sciences, 6, 129. https://doi.org/10.3390/app605012
+9.) Välimäki, V., & Reiss, J. (2016). All About Audio Equalization: Solutions and Frontiers. Applied Sciences, 6, 129. https://doi.org/10.3390/app605012
 
 Cited by: 259
