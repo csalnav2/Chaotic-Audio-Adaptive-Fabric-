@@ -112,6 +112,8 @@ The solver seeds its initial state deterministically and advances by fixed-step 
 3. Return to the captured settings, resume visual motion, and play a local track. Compare the reference and driven beads on their matching curves. As an arithmetic check, a steady, ideal bass-only input at digital RMS $0.10$ gives $x_{\mathrm{bass}} \approx 0.51325$ and a bead lead of $0.06286$ laps at the default gains. Real decoded tracks can have energy in several bands. Pausing audio lets the phase offset decay while the shared cycle continues.
 
 
+Literature Citations:
+
 Čindrak, S., Donvil, B., Lüdge, K., & Jaurigue, L. (2024). Enhancing the performance of quantum reservoir computing and solving the time-complexity problem by artificial memory restriction. Physical Review Research, 6. https://doi.org/10.1103/physrevresearch.6.013051
 
 Cited by: 42
